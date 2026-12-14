@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "envat",
+  "version": "${version}",
+  "name": "Envat",
+  "description": "/envat ile envanter temizleme butonu",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.envat.EnvatMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
